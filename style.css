@@ -1,9 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
 * {
     box-sizing: border-box;
 }
 body {
     background-color:	#FFFAFA;
-    font-family:'Lato',Helvetica,Arial;
+    font-family: Archivo Black;
     font-size:15px;
     display:flex;
     margin:0;
@@ -46,7 +47,6 @@ header {
 aside {
     background-color:#006b173d;
     width:0vw;
-    font-family:'Hepta Slab', Helvetica, Arial;
     transition:all ease .2s;
     overflow-x:hidden;
 }
@@ -60,9 +60,7 @@ main {
     flex:1;
     padding:20px;
 }
-h1 {
-    font-family:'Hepta Slab', Helvetica, Arial;
-}
+
 .pizza-area {
     display:grid;
     grid-template-columns: repeat(3, 1fr);
@@ -70,7 +68,6 @@ h1 {
 .pizza-item {
     text-align: center;
     max-width:250px;
-    font-family:'Hepta Slab', Helvetica, Arial;
     margin:0 auto 50px auto;
 }
 .pizza-item a {
@@ -162,7 +159,6 @@ h1 {
 }
 .pizzaInfo {
     flex:1;
-    font-family:'Hepta Slab', Helvetica, Arial;
     padding-bottom:50px;
 }
 .pizzaInfo h1 {
@@ -172,7 +168,6 @@ h1 {
     font-size:15px;
     color:#999;
     margin-top:10px;
-    font-family:'Lato',Helvetica,Arial;
 }
 .pizzaInfo--sector {
     color:#000000;
