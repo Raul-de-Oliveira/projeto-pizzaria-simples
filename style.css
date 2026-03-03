@@ -45,7 +45,7 @@ header {
 }
 
 aside {
-    background-color:#006b173d;
+    background-color:#a2e2b0;
     width:0vw;
     transition:all ease .2s;
     overflow-x:hidden;
@@ -55,6 +55,7 @@ aside.show {
 }
 .cart--area {
     padding:20px;
+    
 }
 main {
     flex:1;
@@ -126,7 +127,7 @@ main {
     top:0;
     bottom:0;
     right:0;
-    background-color:rgba(255, 255, 255, 0.5);
+    background-color:rgb(255, 255, 255);
     display:none;
     transition: all ease .5s;
     justify-content: center;
@@ -296,14 +297,14 @@ main {
     outline:0;
     cursor:pointer;
     padding:0px 10px;
-    color:#333;
+    color:#000000;
 }
 .cart--item--qt {
     line-height: 30px;
     font-size: 12px;
     font-weight: bold;
     padding: 0px 5px;
-    color:#000;
+    color:#000000;
 }
 .cart--totalitem {
     padding:15px 0;
@@ -325,11 +326,11 @@ main {
     padding:20px 30px;
     border-radius:20px;
     background-color:#48d05f;
-    color:#FFF;
+    color:#000000;
     cursor:pointer;
     text-align:center;
     margin-top:20px;
-    border:2px solid #63f77c;
+    border:2px solid #218d33;
     transition: all ease .2s;
 }
 .cart--finalizar:hover {
