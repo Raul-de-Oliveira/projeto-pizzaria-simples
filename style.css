@@ -3,7 +3,7 @@
     box-sizing: border-box;
 }
 body {
-    background-color:	#FFFAFA;
+    background-color:	#ffffeb;
     font-family: Archivo Black;
     font-size:15px;
     display:flex;
@@ -20,7 +20,8 @@ header {
     top:0;
     right:0;
     height:60px;
-    background-color:#515f45;
+    background-color:#3CB371;
+    border-bottom: 2px solid rgb(0, 0, 0);
     display:none;
     justify-content: flex-end;
     align-items: center;
@@ -28,11 +29,12 @@ header {
 .menu-openner {
     margin-right: 15px;
     font-size: 26px;
-    background-color: #9ae29d;
-    border: 2px solid rgb(34, 105, 16);
+    background-color: 	#acfff1;
+    border: 3px solid rgb(0, 0, 0);
     padding: 5px 20px;
-    border-radius: 5px;
+    border-radius: 30px;
     cursor: pointer;
+    color: rgb(0, 0, 0);
 }
 .menu-openner span {
     margin-right:10px;
@@ -45,17 +47,22 @@ header {
 }
 
 aside {
-    background-color:#a2e2b0;
+    background-color:#e5e9bd;
     width:0vw;
     transition:all ease .2s;
     overflow-x:hidden;
+   border-left: 3px solid black;
 }
 aside.show {
     width:30vw;
+    
 }
 .cart--area {
     padding:20px;
     
+}
+.cart--area .menu-closer{
+    cursor: pointer;
 }
 main {
     flex:1;
@@ -90,9 +97,9 @@ main {
 .pizza-item--add {
     width:50px;
     height:50px;
-    line-height:45px;
+    line-height:40px;
     border-radius:25px;
-    background-color:#318620;
+    background-color:#000000;
     border: 2px solid rgb(0, 255, 0);
     text-align:center;
     color:#FFF;
@@ -102,7 +109,7 @@ main {
     transition:all ease .2s;
 }
 .pizza-item a:hover .pizza-item--add {
-    background-color:#28d136;
+    background-color:#2bad38;
 }
 .pizza-item--price {
     font-size:15px;
@@ -112,12 +119,12 @@ main {
 .pizza-item--name {
     font-size:20px;
     font-weight: bold;
-    color:#000;
+    color:#000000;
     margin-top:5px;
 }
 .pizza-item--desc {
     font-size:13px;
-    color:#555;
+    color:#868686;
     margin-top:10px;
 }
 
@@ -127,7 +134,7 @@ main {
     top:0;
     bottom:0;
     right:0;
-    background-color:rgb(255, 255, 255);
+    background-color:rgba(255, 255, 255, 0.705);
     display:none;
     transition: all ease .5s;
     justify-content: center;
