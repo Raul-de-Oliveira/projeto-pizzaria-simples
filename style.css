@@ -21,6 +21,14 @@ main h1 {
     
     
 }
+.categoria-titulo {
+     margin-top: 50px;
+    margin-bottom: 25px;
+    color: #df0000;
+    border-bottom: 3px solid #df0000;
+    padding-bottom: 10px;
+    font-size: 32px;
+}
 main {
     flex:1;
     padding:20px;
@@ -98,14 +106,21 @@ aside.show {
     text-decoration: none;
 }
 .pizza-item--img {
-    width:200px;
-    height:200px;
-    border-radius:100px;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     box-shadow:10px 15px 40px rgb(80, 80, 80);
 }
+
 .pizza-item--img img {
-    width:100%;
-    height:auto;
+    max-width: 80%;
+    max-height: 80%;
+    width: auto;
+    height: auto;
 }
 .pizza-item--add {
     width:50px;
@@ -140,6 +155,10 @@ aside.show {
     font-size:13px;
     color:#868686;
     margin-top:10px;
+}
+.bebida .pizza-item--img img {
+    max-height: 160px;
+    width: auto;
 }
 
 .pizzaWindowArea {

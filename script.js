@@ -7,7 +7,9 @@ const cs = (el)=>document.querySelectorAll(el);
 pizzaJson.map((item, index)=>{
     let pizzaItem = c('.models .pizza-item').cloneNode(true);
 
-    
+    if(item.category === 'bebidas'){
+    pizzaItem.classList.add('bebida');
+}
     pizzaItem.setAttribute('data-key', index)
      pizzaItem.querySelector('.pizza-item--img img').src = item.img;
      pizzaItem.querySelector('.pizza-item--price').innerHTML = `R$ ${item.price.toFixed(2)}`;
@@ -39,7 +41,17 @@ pizzaJson.map((item, index)=>{
          c('.pizzaWindowArea').style.opacity = 1;
        }, 150)     
      });
-    c('.pizza-area').append(pizzaItem);
+    if(item.category === 'salgadas') {
+    c('.salgadas').append(pizzaItem);
+}
+
+if(item.category === 'doces') {
+    c('.doces').append(pizzaItem);
+}
+
+if(item.category === 'bebidas') {
+    c('.bebidas').append(pizzaItem);
+}
 })
 
 //Eventos do modal
