@@ -3,8 +3,8 @@
     box-sizing: border-box;
 }
 body {
-    background-color:	#ffffeb;
-    font-family: Archivo Black;
+    background-color:	#ffefd1;
+    font-family: Arial;
     font-size:15px;
     display:flex;
     margin:0;
@@ -13,14 +13,26 @@ body {
 .models {
     display:none;
 }
-
+main h1 {
+    color: #df0000;
+    font-style:italic;
+    text-decoration: underline overline;
+    font-family: Archivo;
+    
+    
+}
+main {
+    flex:1;
+    padding:20px;
+    font-size: 20px;
+}
 header {
     position: fixed;
     left:0;
     top:0;
     right:0;
     height:60px;
-    background-color:#3CB371;
+    background-color:#ff0000;
     border-bottom: 2px solid rgb(0, 0, 0);
     display:none;
     justify-content: flex-end;
@@ -29,10 +41,10 @@ header {
 .menu-openner {
     margin-right: 15px;
     font-size: 26px;
-    background-color: 	#acfff1;
-    border: 3px solid rgb(0, 0, 0);
+    background-color: 	#ffffff;
+    border: 2px solid rgb(0, 0, 0);
     padding: 5px 20px;
-    border-radius: 30px;
+    border-radius: 10px;
     cursor: pointer;
     color: rgb(0, 0, 0);
 }
@@ -44,10 +56,14 @@ header {
     height:32px;
     display:none;
     font-size: 30px;
+    margin-bottom: 50px;
+    
 }
-
+.menu-closer:hover {
+    opacity: 70%;
+}
 aside {
-    background-color:#e5e9bd;
+    background-color:#ffffff;
     width:0vw;
     transition:all ease .2s;
     overflow-x:hidden;
@@ -58,16 +74,13 @@ aside.show {
     
 }
 .cart--area {
-    padding:20px;
+    padding:30px;
     
 }
 .cart--area .menu-closer{
     cursor: pointer;
 }
-main {
-    flex:1;
-    padding:20px;
-}
+
 
 .pizza-area {
     display:grid;
@@ -75,7 +88,7 @@ main {
 }
 .pizza-item {
     text-align: center;
-    max-width:250px;
+    max-width:300px;
     margin:0 auto 50px auto;
 }
 .pizza-item a {
@@ -88,7 +101,7 @@ main {
     width:200px;
     height:200px;
     border-radius:100px;
-    box-shadow:10px 15px 40px rgb(0, 0, 0);
+    box-shadow:10px 15px 40px rgb(80, 80, 80);
 }
 .pizza-item--img img {
     width:100%;
@@ -97,24 +110,25 @@ main {
 .pizza-item--add {
     width:50px;
     height:50px;
-    line-height:40px;
-    border-radius:25px;
-    background-color:#000000;
-    border: 2px solid rgb(0, 255, 0);
+    line-height:45px;
+    border-radius:30px;
+    background-color:#ffffff;
+    border: 2px solid rgb(0, 0, 0);
     text-align:center;
-    color:#FFF;
-    font-size:22px;
+    color:#000000;
+    font-size:35px;
     cursor:pointer;
     margin-top:-25px;
     transition:all ease .2s;
 }
 .pizza-item a:hover .pizza-item--add {
-    background-color:#2bad38;
+    background-color:#4cb63e;
 }
 .pizza-item--price {
-    font-size:15px;
-    color:#333;
+    font-size:20px;
+    color:#000000;
     margin-top:5px;
+    font-weight: 500;
 }
 .pizza-item--name {
     font-size:20px;
@@ -134,7 +148,7 @@ main {
     top:0;
     bottom:0;
     right:0;
-    background-color:rgba(255, 255, 255, 0.705);
+    background-color:rgba(255, 255, 255, 0.582);
     display:none;
     transition: all ease .5s;
     justify-content: center;
@@ -145,7 +159,7 @@ main {
     width:900px;
     background-color:#FFF;
     border-radius:10px;
-    box-shadow:0px 0px 15px #999;
+    box-shadow:0px 0px 15px #8d8d8d;
     display:flex;
     margin:20px 0px;
 }
@@ -158,11 +172,11 @@ main {
 .pizzaBig--back {
     position:absolute;
     width:30px;
-    height:30px;
-    background-color:#000;
+    height:20px;
+    background-color:#000000;
 }
 .pizzaBig img {
-    height:400px;
+    height:200px;
     width:auto;
 }
 .pizzaInfo {
@@ -198,11 +212,11 @@ main {
     cursor:pointer;
 }
 .pizzaInfo--size:hover {
-    background-color:#ad54005e;
+    background-color:#af69002f;
 }
 .pizzaInfo--size.selected {
-    background-color:#ad5400;
-    color:#FFF;
+    background-color:#af6900;
+    color:#ffffff;
 }
 .pizzaInfo--size.selected span {
     color:#D6D6D6;
@@ -233,35 +247,44 @@ main {
     outline:0;
     cursor:pointer;
     padding:0px 10px;
-    color:#333;
+    color:#000000;
 }
 .pizzaInfo--qt {
     line-height: 30px;
     font-size: 12px;
     font-weight: bold;
     padding: 0px 5px;
-    color:#000;
+    color:#000000;
 }
 .pizzaInfo--addButton {
     margin-top:30px;
     padding:20px 30px;
     border-radius:20px;
-    background-color:#129b29;
-    border: 2px solid rgb(30, 255, 0);
+    background-color:#077219;
+    border: 2px solid rgb(138, 255, 138);
     color:#FFF;
     display:inline-block;
     cursor:pointer;
     margin-right:30px;
 }
 .pizzaInfo--addButton:hover {
-    background-color:#14cf33;
+    opacity: 80%;
 }
 .pizzaInfo--cancelButton {
     display:inline-block;
     cursor:pointer;
+    background-color: #ff0000;
+    border: 2px solid rgb(255, 131, 131);
+    padding: 20px;
+     border-radius: 20px;
+     color:#ffffff;
+}
+.pizzaInfo--cancelButton:hover {
+    opacity: 70%;
+   
 }
 .pizzaInfo--cancelMobileButton {
-    display:none;
+    display: none;
     height:50px;
     width: 50px;
     align-items: center;
@@ -269,11 +292,15 @@ main {
     line-height: 45px;
     margin-bottom:30px;
    cursor: pointer;
-    background-color:#ff00002a;
-    border: 2px solid #df2d62;
+   font-weight: bolder;
+    background-color:#ff4141;
+    border: 2px solid #000000;
     border-radius: 20px;
 
     
+}
+.pizzaInfo--cancelMobileButton:hover {
+    opacity: 80%;
 }
 .cart {
     margin-bottom:20px;
@@ -293,9 +320,10 @@ main {
 }
 .cart--item--qtarea {
     display:inline-flex;
-    background-color:#ffffff;
+    background-color:#eeeeee;
     border-radius:10px;
     height:30px;
+    margin-left: 10px;
 }
 .cart--item--qtarea button {
     border:0;
@@ -316,7 +344,7 @@ main {
 .cart--totalitem {
     padding:15px 0;
     border-top:1px solid #000000;
-    color:#e40000;
+    color:#646464;
     display:flex;
     justify-content: space-between;
     font-size:15px;
@@ -326,7 +354,7 @@ main {
 }
 .cart--totalitem.big {
     font-size:20px;
-    color:#000;
+    color:#2058be;
     font-weight: bold;
 }
 .cart--finalizar {
@@ -341,7 +369,7 @@ main {
     transition: all ease .2s;
 }
 .cart--finalizar:hover {
-    background-color:#35af4a;
+    opacity: 80%;
 }
 
 @media (max-width:1000px) {
